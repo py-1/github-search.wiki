@@ -3,8 +3,118 @@
 * Unauthenticated: <b>60</b> requests/hour
 * Authenticated (Personal Access Token): <b>5000</b> requests/hour
 
+
 **API endpoints of interest**
 
 * [List repos for a user](https://docs.github.com/en/free-pro-team@latest/rest/reference/repos#list-repositories-for-a-user)
 * [List repos for an organization](https://docs.github.com/en/free-pro-team@latest/rest/reference/repos#list-organization-repositories)
 
+
+**Sample Response for list of repos**
+
+Below is a sample response for `/users/octocat/repos`. Only included one repo of the array
+
+```
+[
+ {
+    "id": 56271164,
+    "node_id": "MDEwOlJlcG9zaXRvcnk1NjI3MTE2NA==",
+    "name": "test-repo1",
+    "full_name": "octocat/test-repo1",
+    "private": false,
+    "owner": {
+      "login": "octocat",
+      "id": 583231,
+      "node_id": "MDQ6VXNlcjU4MzIzMQ==",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/583231?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/octocat",
+      "html_url": "https://github.com/octocat",
+      "followers_url": "https://api.github.com/users/octocat/followers",
+      "following_url": "https://api.github.com/users/octocat/following{/other_user}",
+      "gists_url": "https://api.github.com/users/octocat/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/octocat/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/octocat/subscriptions",
+      "organizations_url": "https://api.github.com/users/octocat/orgs",
+      "repos_url": "https://api.github.com/users/octocat/repos",
+      "events_url": "https://api.github.com/users/octocat/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/octocat/received_events",
+      "type": "User",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/octocat/test-repo1",
+    "description": null,
+    "fork": false,
+    "url": "https://api.github.com/repos/octocat/test-repo1",
+    "forks_url": "https://api.github.com/repos/octocat/test-repo1/forks",
+    "keys_url": "https://api.github.com/repos/octocat/test-repo1/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/octocat/test-repo1/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/octocat/test-repo1/teams",
+    "hooks_url": "https://api.github.com/repos/octocat/test-repo1/hooks",
+    "issue_events_url": "https://api.github.com/repos/octocat/test-repo1/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/octocat/test-repo1/events",
+    "assignees_url": "https://api.github.com/repos/octocat/test-repo1/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/octocat/test-repo1/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/octocat/test-repo1/tags",
+    "blobs_url": "https://api.github.com/repos/octocat/test-repo1/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/octocat/test-repo1/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/octocat/test-repo1/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/octocat/test-repo1/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/octocat/test-repo1/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/octocat/test-repo1/languages",
+    "stargazers_url": "https://api.github.com/repos/octocat/test-repo1/stargazers",
+    "contributors_url": "https://api.github.com/repos/octocat/test-repo1/contributors",
+    "subscribers_url": "https://api.github.com/repos/octocat/test-repo1/subscribers",
+    "subscription_url": "https://api.github.com/repos/octocat/test-repo1/subscription",
+    "commits_url": "https://api.github.com/repos/octocat/test-repo1/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/octocat/test-repo1/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/octocat/test-repo1/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/octocat/test-repo1/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/octocat/test-repo1/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/octocat/test-repo1/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/octocat/test-repo1/merges",
+    "archive_url": "https://api.github.com/repos/octocat/test-repo1/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/octocat/test-repo1/downloads",
+    "issues_url": "https://api.github.com/repos/octocat/test-repo1/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/octocat/test-repo1/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/octocat/test-repo1/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/octocat/test-repo1/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/octocat/test-repo1/labels{/name}",
+    "releases_url": "https://api.github.com/repos/octocat/test-repo1/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/octocat/test-repo1/deployments",
+    "created_at": "2016-04-14T21:29:25Z",
+    "updated_at": "2020-10-22T20:34:18Z",
+    "pushed_at": "2018-08-10T17:10:29Z",
+    "git_url": "git://github.com/octocat/test-repo1.git",
+    "ssh_url": "git@github.com:octocat/test-repo1.git",
+    "clone_url": "https://github.com/octocat/test-repo1.git",
+    "svn_url": "https://github.com/octocat/test-repo1",
+    "homepage": null,
+    "size": 1,
+    "stargazers_count": 5,
+    "watchers_count": 5,
+    "language": null,
+    "has_issues": false,
+    "has_projects": true,
+    "has_downloads": true,
+    "has_wiki": true,
+    "has_pages": false,
+    "forks_count": 5,
+    "mirror_url": null,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 0,
+    "license": null,
+    "forks": 5,
+    "open_issues": 0,
+    "watchers": 5,
+    "default_branch": "gh-pages",
+    "permissions": {
+      "admin": false,
+      "push": false,
+      "pull": true
+    }
+  },
+  ...
+]
+```
